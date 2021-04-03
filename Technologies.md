@@ -2,7 +2,7 @@
 * Backend: Django (+postgres orm)
 * Frontend: Bootstrap
 * Development tools: Pycharm
-* Система контроля версий: Git
+* Version control system: Git
 * Hosting service: Github
 * Bug tracker: Jira
 * CI/CD: GitHub
