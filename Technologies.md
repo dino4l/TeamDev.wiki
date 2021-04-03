@@ -4,6 +4,7 @@
 * Development tools: Pycharm
 * Version control system: Git
 * Hosting service: Github
+* CodeStyle : http://google.github.io/styleguide/
 * Bug tracker: Jira
 * CI/CD: GitHub
 * Documentation: GitHub
