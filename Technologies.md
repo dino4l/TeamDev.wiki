@@ -10,4 +10,4 @@
 * Documentation: GitHub
 
 ## Ограничения по клиентскому оборудованию:
-Должно работать на браузерах, основанных на Chromium (Google Chrome, Opera,...)
+Должно работать (как минимум) на браузерах, основанных на Chromium (Google Chrome, Opera,...)
