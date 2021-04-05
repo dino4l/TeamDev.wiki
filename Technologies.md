@@ -11,3 +11,11 @@
 
 ## Ограничения по клиентскому оборудованию:
 Должно работать (как минимум) на браузерах, основанных на Chromium (Google Chrome, Opera,...)
+
+## Правила ветвления
+
+[Модель разработки git flow](https://github.com/SergeFocus/git-flow)
+
+![ER-диаграмма](https://github.com/dino4l/TeamDev/raw/master/media/branches.png)
+
+
