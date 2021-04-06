@@ -1,6 +1,11 @@
 # Состав команды:
 
-1. Цораев Ролан ИУ7-83Б ([git](https://github.com/dino4l)). Email: tsrea17u864@student.bmstu.ru
+1. Цораев Ролан ИУ7-83Б ([git](https://github.com/dino4l))
+
+Email: tsrea17u864@student.bmstu.ru
+
+<img src="https://github.com/dino4l/TeamDev/raw/master/media/Tsoraev.jpg" width="250" height="310">
+
 
 2. Мороз Дмитрий ИУ7-83Б ([git](https://github.com/barefol))
 
