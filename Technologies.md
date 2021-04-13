@@ -14,7 +14,7 @@
 
 ## Правила ветвления
 
-[Модель разработки git flow](https://github.com/SergeFocus/git-flow)
+[Модель разработки git flow](https://nvie.com/posts/a-successful-git-branching-model/)
 
 ![ER-диаграмма](https://github.com/dino4l/TeamDev/raw/master/media/branches.png)
 
