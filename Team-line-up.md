@@ -21,3 +21,11 @@ Email: barefol@gmail.com
 Email: nnikitin12345@gmail.com
 
 <img src="https://github.com/dino4l/TeamDev/raw/master/media/FurDik.jpg" width="250" height="315">
+
+---
+
+4. Васильев Никита ИУ7-83 ([git](https://github.com/FattyBastard))
+
+Email: mr.nikitausersan@mail.ru
+
+---
