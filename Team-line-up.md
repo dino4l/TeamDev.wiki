@@ -28,4 +28,6 @@ Email: nnikitin12345@gmail.com
 
 Email: mr.nikitausersan@mail.ru
 
+<img src="https://github.com/dino4l/TeamDev/raw/master/media/Vasiliev.jpg" width="250" height="315">
+
 ---
